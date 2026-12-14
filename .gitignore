@@ -1,0 +1,6 @@
+.vn_attack_state.txt
+*.cap
+*.csv
+*.pcapng
+*.tmp
+*.log
