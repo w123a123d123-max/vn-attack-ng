@@ -1,7 +1,22 @@
 # 🛡️ VN Attack-ng
+# 1. تحديث النظام وتثبيت الأدوات المطلوبة
+sudo apt update && sudo apt install -y aircrack-ng crunch wireless-tools git python3 python3-pip
+
+# 2. تحميل الأداة من GitHub
+git clone https://github.com/w123a123d123-max/vn-attack-ng.git
+
+# 3. الدخول على المجلد
+cd vn-attack-ng
+
+# 4. إعطاء صلاحية التنفيذ
+chmod +x vn-attack.sh
+
+# 5. تشغيل الأداة
+sudo ./vn-attack.sh
 
 **المصمم:** وليد زكريا عصمت
 
+*****************************************************************/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/
 ## ⚠️ تنبيه قانوني
 
 > هذه الأداة للأغراض التعليمية والاختبار الأخلاقي فقط.
